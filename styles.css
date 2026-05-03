@@ -56,8 +56,6 @@ section { margin: 1.5rem 0; }
   padding: 1rem;
 }
 .card h3 { margin: 0 0 .4rem; font-size: 1.04rem; }
-.cn { font-weight: 700; }
-.en { color: var(--muted); font-size: .93rem; margin-left: .35rem; }
 ul { margin: .4rem 0 0 1rem; padding: 0; }
 .contact {
   display: flex;
