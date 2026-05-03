@@ -1,187 +1,49 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="zh-CN" data-lang="zh">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>天乙合会 Tianyi Hehui</title>
     <meta name="description" content="天乙合会：决策、空间、心性的整合系统。Tianyi Hehui: integrated systems for decision, space, and inner alignment." />
-    <style>
-      :root {
-        --bg: #faf8f3;
-        --card: #fff;
-        --ink: #1f2937;
-        --muted: #6b7280;
-        --line: #e5e7eb;
-        --brand: #7c3aed;
-      }
-      * { box-sizing: border-box; }
-      body {
-        margin: 0;
-        font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-        color: var(--ink);
-        background: var(--bg);
-        line-height: 1.6;
-      }
-      .wrap { max-width: 1080px; margin: 0 auto; padding: 1rem; }
-      .hero {
-        background: linear-gradient(120deg, #ede9fe 0%, #f5f3ff 40%, #ffffff 100%);
-        border: 1px solid var(--line);
-        border-radius: 16px;
-        padding: 2rem 1.25rem;
-        margin-top: 1rem;
-      }
-      h1 { margin: 0; font-size: clamp(1.75rem, 2.8vw, 2.6rem); }
-      .subtitle { color: var(--muted); margin: .5rem 0 1rem; }
-      .pill-nav {
-        display: flex;
-        flex-wrap: wrap;
-        gap: .5rem;
-        margin: 1rem 0 0;
-        padding: 0;
-        list-style: none;
-      }
-      .pill-nav a {
-        display: inline-block;
-        text-decoration: none;
-        color: #4c1d95;
-        background: #f3e8ff;
-        border: 1px solid #e9d5ff;
-        border-radius: 999px;
-        padding: .45rem .8rem;
-        font-size: .92rem;
-      }
-      section { margin: 1.5rem 0; }
-      .section-title { margin-bottom: .75rem; }
-      .grid {
-        display: grid;
-        gap: .9rem;
-        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      }
-      .card {
-        background: var(--card);
-        border: 1px solid var(--line);
-        border-radius: 12px;
-        padding: 1rem;
-      }
-      .card h3 { margin: 0 0 .4rem; font-size: 1.04rem; }
-      .cn { font-weight: 700; }
-      .en { color: var(--muted); font-size: .93rem; margin-left: .35rem; }
-      ul { margin: .4rem 0 0 1rem; padding: 0; }
-      .contact {
-        display: flex;
-        flex-wrap: wrap;
-        gap: .6rem;
-        margin-top: .8rem;
-      }
-      .btn {
-        text-decoration: none;
-        border-radius: 10px;
-        padding: .65rem .95rem;
-        border: 1px solid var(--line);
-        background: #fff;
-        color: var(--ink);
-      }
-      .btn.primary {
-        background: var(--brand);
-        color: #fff;
-        border-color: var(--brand);
-      }
-      footer {
-        color: var(--muted);
-        font-size: .9rem;
-        padding: 1rem 0 2rem;
-      }
-    </style>
+    <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
     <div class="wrap">
       <header class="hero" id="home">
-        <h1>天乙合会 <span class="en">Tianyi Hehui</span></h1>
-        <p class="subtitle">决策 × 空间 × 心性的整合系统 / Integrated systems for Decision × Space × Inner Alignment</p>
+        <h1><span data-lang="zh">天乙合会</span><span data-lang="en">Tianyi Hehui</span></h1>
+        <p class="subtitle">
+          <span data-lang="zh">决策 × 空间 × 心性的整合系统</span>
+          <span data-lang="en">Integrated systems for Decision × Space × Inner Alignment</span>
+        </p>
+        <div class="lang-switch" aria-label="Language switch">
+          <button type="button" data-switch-lang="zh">中文</button>
+          <button type="button" data-switch-lang="en">EN</button>
+        </div>
         <nav aria-label="Main navigation">
           <ul class="pill-nav">
-            <li><a href="#about">关于 About</a></li>
-            <li><a href="#decision">人生决策 Decision</a></li>
-            <li><a href="#space">空间能量 Space</a></li>
-            <li><a href="#inner">心性调频 Inner</a></li>
-            <li><a href="#academy">课程 Academy</a></li>
-            <li><a href="#cases">案例 Cases</a></li>
-            <li><a href="#contact">联系 Contact</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#decision">Decision</a></li>
+            <li><a href="#space">Space</a></li>
+            <li><a href="#inner">Inner</a></li>
+            <li><a href="#academy">Academy</a></li>
+            <li><a href="#cases">Cases</a></li>
+            <li><a href="#contact">Contact</a></li>
           </ul>
         </nav>
       </header>
 
       <main>
-        <section id="about">
-          <h2 class="section-title">关于天乙合会 <span class="en">About</span></h2>
-          <div class="card">
-            <ul>
-              <li>我们的方法论（决策 × 空间 × 心性）</li>
-              <li>系统来源（东方术数 + 现代心理结构）</li>
-            </ul>
-          </div>
-        </section>
-
-        <section id="decision">
-          <h2 class="section-title">人生决策系统 <span class="en">Decision System</span></h2>
-          <div class="grid">
-            <article class="card"><h3>一对一人生决策咨询</h3></article>
-            <article class="card"><h3>事业方向分析</h3></article>
-            <article class="card"><h3>感情与关系决策</h3></article>
-          </div>
-        </section>
-
-        <section id="space">
-          <h2 class="section-title">空间能量系统 <span class="en">Space Energy</span></h2>
-          <div class="grid">
-            <article class="card"><h3>家居能量优化</h3></article>
-            <article class="card"><h3>办公空间布局</h3></article>
-            <article class="card"><h3>财运与阻滞分析</h3></article>
-          </div>
-        </section>
-
-        <section id="inner">
-          <h2 class="section-title">心性调频系统 <span class="en">Inner System</span></h2>
-          <div class="grid">
-            <article class="card"><h3>咒音疗愈体系</h3></article>
-            <article class="card"><h3>情绪清理训练</h3></article>
-            <article class="card"><h3>能量稳定系统</h3></article>
-          </div>
-        </section>
-
-        <section id="academy">
-          <h2 class="section-title">合会课程 <span class="en">Academy</span></h2>
-          <div class="grid">
-            <article class="card"><h3>天乙系统课程（核心产品）</h3></article>
-            <article class="card"><h3>奇门决策训练营</h3></article>
-            <article class="card"><h3>能量觉醒课程</h3></article>
-          </div>
-        </section>
-
-        <section id="cases">
-          <h2 class="section-title">案例 <span class="en">Case Studies</span></h2>
-          <div class="grid">
-            <article class="card"><h3>事业突破案例</h3></article>
-            <article class="card"><h3>感情修复案例</h3></article>
-            <article class="card"><h3>空间调整案例</h3></article>
-          </div>
-        </section>
-
-        <section id="contact">
-          <h2 class="section-title">联系 <span class="en">Contact</span></h2>
-          <div class="card">
-            <p>欢迎预约咨询，我们将根据你的问题匹配合适的系统路径。</p>
-            <div class="contact">
-              <a class="btn primary" href="#">WhatsApp预约</a>
-              <a class="btn" href="#">在线咨询表单</a>
-            </div>
-          </div>
-        </section>
+        <section id="about"><h2 class="section-title">关于 / About</h2><div class="card"><ul><li><span data-lang="zh">我们的方法论（决策 × 空间 × 心性）</span><span data-lang="en">Our methodology (Decision × Space × Inner)</span></li><li><span data-lang="zh">系统来源（东方术数 + 现代心理结构）</span><span data-lang="en">System roots (Eastern metaphysics + modern psychology)</span></li></ul></div></section>
+        <section id="decision"><h2 class="section-title">人生决策 / Decision</h2><div class="grid"><article class="card"><h3><span data-lang="zh">一对一人生决策咨询</span><span data-lang="en">1:1 Life Decision Consulting</span></h3></article><article class="card"><h3><span data-lang="zh">事业方向分析</span><span data-lang="en">Career Direction Analysis</span></h3></article><article class="card"><h3><span data-lang="zh">感情与关系决策</span><span data-lang="en">Relationship Decision Guidance</span></h3></article></div></section>
+        <section id="space"><h2 class="section-title">空间能量 / Space Energy</h2><div class="grid"><article class="card"><h3><span data-lang="zh">家居能量优化</span><span data-lang="en">Home Energy Optimization</span></h3></article><article class="card"><h3><span data-lang="zh">办公空间布局</span><span data-lang="en">Office Layout Strategy</span></h3></article><article class="card"><h3><span data-lang="zh">财运与阻滞分析</span><span data-lang="en">Wealth Flow & Block Analysis</span></h3></article></div></section>
+        <section id="inner"><h2 class="section-title">心性调频 / Inner System</h2><div class="grid"><article class="card"><h3><span data-lang="zh">咒音疗愈体系</span><span data-lang="en">Mantra Sound Healing</span></h3></article><article class="card"><h3><span data-lang="zh">情绪清理训练</span><span data-lang="en">Emotional Clearing Practice</span></h3></article><article class="card"><h3><span data-lang="zh">能量稳定系统</span><span data-lang="en">Energy Stabilization System</span></h3></article></div></section>
+        <section id="academy"><h2 class="section-title">合会课程 / Academy</h2><div class="grid"><article class="card"><h3><span data-lang="zh">天乙系统课程（核心产品）</span><span data-lang="en">Tianyi Core Program</span></h3></article><article class="card"><h3><span data-lang="zh">奇门决策训练营</span><span data-lang="en">Qimen Decision Bootcamp</span></h3></article><article class="card"><h3><span data-lang="zh">能量觉醒课程</span><span data-lang="en">Energy Awakening Course</span></h3></article></div></section>
+        <section id="cases"><h2 class="section-title">案例 / Case Studies</h2><div class="grid"><article class="card"><h3><span data-lang="zh">事业突破案例</span><span data-lang="en">Career Breakthrough Cases</span></h3></article><article class="card"><h3><span data-lang="zh">感情修复案例</span><span data-lang="en">Relationship Recovery Cases</span></h3></article><article class="card"><h3><span data-lang="zh">空间调整案例</span><span data-lang="en">Space Adjustment Cases</span></h3></article></div></section>
+        <section id="contact"><h2 class="section-title">联系 / Contact</h2><div class="card"><p><span data-lang="zh">欢迎预约咨询，我们将根据你的问题匹配合适的系统路径。</span><span data-lang="en">Book a consultation and we will match your needs with the right system path.</span></p><div class="contact"><a class="btn primary" href="#">WhatsApp预约</a><a class="btn" href="#">在线咨询表单</a></div></div></section>
       </main>
 
-      <footer>
-        © Tianyi Hehui · 天乙合会
-      </footer>
+      <footer>© Tianyi Hehui · 天乙合会</footer>
     </div>
+    <script src="script.js"></script>
   </body>
 </html>
